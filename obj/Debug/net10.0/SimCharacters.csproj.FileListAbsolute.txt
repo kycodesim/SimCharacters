@@ -1,0 +1,14 @@
+C:\Users\pupsr\Documents\Projects\SimCharacters\bin\Debug\net10.0\SimCharacters.exe
+C:\Users\pupsr\Documents\Projects\SimCharacters\bin\Debug\net10.0\SimCharacters.deps.json
+C:\Users\pupsr\Documents\Projects\SimCharacters\bin\Debug\net10.0\SimCharacters.runtimeconfig.json
+C:\Users\pupsr\Documents\Projects\SimCharacters\bin\Debug\net10.0\SimCharacters.dll
+C:\Users\pupsr\Documents\Projects\SimCharacters\bin\Debug\net10.0\SimCharacters.pdb
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\SimCharacters.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\SimCharacters.AssemblyInfoInputs.cache
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\SimCharacters.AssemblyInfo.cs
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\SimCharacters.csproj.CoreCompileInputs.cache
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\SimCharacters.dll
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\refint\SimCharacters.dll
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\SimCharacters.pdb
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\SimCharacters.genruntimeconfig.cache
+C:\Users\pupsr\Documents\Projects\SimCharacters\obj\Debug\net10.0\ref\SimCharacters.dll
